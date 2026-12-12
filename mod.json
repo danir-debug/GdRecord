@@ -1,0 +1,28 @@
+{
+	"geode": "6.0.0",
+	"gd": {
+		"android": "2.2091",
+		"win": "2.2091"
+	},
+	"version": "v0.1.0",
+	"id": "aero.gdrec",
+	"name": "GdRec",
+	"developer": "AeRo",
+	"description": "Custom recorder overlay & menu for GD 2.2091",
+	"settings": {
+		"hide-button-on-capture": {
+			"name": "Hide REC button on capture",
+			"description": "Hide overlay during frame capture so it doesn't appear on video",
+			"type": "bool",
+			"default": true
+		},
+		"target-fps": {
+			"name": "Render FPS",
+			"description": "Target framerate for render",
+			"type": "int",
+			"default": 60,
+			"min": 30,
+			"max": 240
+		}
+	}
+} 
