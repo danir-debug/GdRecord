@@ -233,8 +233,8 @@ class $modify(MyPlayLayer, PlayLayer) {
         GdRecOverlay* m_overlay = nullptr;
     };
 
-    bool init(GJGameLevel* level, bool useReplay, bool dontCreateObjects) {
-        if (!PlayLayer::init(level, useReplay, dontCreateObjects)) return false;
+    bool init(GJGameLevel* level, bool dontCreateObjects) {
+        if (!PlayLayer::init(level, dontCreateObjects)) return false;
 
         m_fields->m_overlay = GdRecOverlay::create();
         if (m_fields->m_overlay) {
